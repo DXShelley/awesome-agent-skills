@@ -12,6 +12,10 @@ Never heard of "agent skills" before? You're in the right place. This is a commu
 
 ---
 
+## 本项目支持
+
+如果本项目对你有帮助，欢迎通过[项目支持页](https://macosx.kooldns.cn/support/awesome-agent-skills/)支持后续维护与迭代。
+
 ## Quick Start (30 seconds)
 
 **Step 1: Pick a skill** from the directory below (or browse at [agent-skill.co](https://agent-skill.co))
